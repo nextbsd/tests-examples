@@ -1,0 +1,4 @@
+Generator: built-in image_gen
+Reference: Ink_app.tiff
+
+Use case: stylized-concept. Asset type: GNUstep Ink desktop application icon. Input image: reference of the current Ink icon. Create a refined new version based closely on this reference: a tipped round pewter-silver inkwell in the upper left, dark open mouth facing diagonally down and right, spilling a vivid cobalt-blue trail of liquid ink toward the lower right. Preserve this recognizable subject, diagonal composition, silver and blue palette, and classic sculpted NeXTSTEP/GNUstep aesthetic. Clean rounded metal forms, restrained highlights, bold readable silhouette at 48 pixels, simplified flowing blue spill. Single centered icon filling about 85% of a square canvas with safe margins. Transparent background with real alpha. No text, no pen, no paper, no app tile, no border, no watermark.
